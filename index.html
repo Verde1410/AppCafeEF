@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Café para llevar</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@700&display=swap" rel="stylesheet">
+      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/toastify-js/src/toastify.min.css">
+    <link rel="stylesheet" href="./style.css">
+
+</head>
+<body>
+
+  <h1>Café para llevar</h1>
+
+  <section>
+    <h2>Datos del cliente</h2>
+    <label for="nombreCliente">Nombre:</label>
+    <input id="nombreCliente" type="text" placeholder="Ingresá tu nombre">
+  </section>
+
+  <section>
+    <h2>Menú de cafés</h2>
+
+    <ul id="listaCafes"></ul>
+
+    <label for="inputCafeId">Ingresá el número del café:</label>
+    <input id="inputCafeId" type="text" placeholder="">
+    <button id="btnAgregar">Agregar al carrito</button>
+  </section>
+
+  <section>
+    <h2>Carrito</h2>
+    <ul id="listaCarrito"></ul>
+    <p>Total: $ <span id="total">0</span></p>
+
+    <button id="btnQuitarUltimo">Eliminar último producto</button>
+    <button id="btnFinalizar">Finalizar pedido</button>
+  </section>
+
+  <section>
+    <h2>Mensajes</h2>
+    <p id="mensaje"></p>
+    <p id="mensajeFinal"></p>
+  </section>
+
+  <script src="https://cdn.jsdelivr.net/npm/toastify-js"></script>
+  
+  <script src="./appCafe.js"></script>
+</body>
+</html>

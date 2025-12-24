@@ -1,0 +1,52 @@
+body {
+  background-color: #d9c4a8;
+  font-family: 'Poppins', sans-serif;
+  margin: 20px;
+}
+
+h1 {
+  font-family: 'Nunito', sans-serif;
+  color: white;
+  font-size: 50px;
+}
+
+h2 {
+  font-family: 'Poppins', sans-serif;
+  color: #000;
+}
+
+label,
+p,
+span,
+input,
+button {
+  font-family: 'Poppins', sans-serif;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  margin: 5px 0;
+  color: #3b2a19;
+}
+
+#mensaje,
+#mensajeFinal {
+  margin-top: 10px;
+  font-weight: bold;
+  color: #5a3e1b;
+}
+
+button {
+  background-color: #bd9269;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  margin: 5px;
+  cursor: pointer;
+  border-radius: 5px;
+  font-size: 14px;
+}

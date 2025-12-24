@@ -1,0 +1,7 @@
+[
+  { "id": 1, "nombre": "Espresso", "precio": 1500 },
+  { "id": 2, "nombre": "Americano", "precio": 1700 },
+  { "id": 3, "nombre": "Café con leche", "precio": 1900 },
+  { "id": 4, "nombre": "Capuccino", "precio": 2200 },
+  { "id": 5, "nombre": "Latte vainilla", "precio": 2400 }
+]
